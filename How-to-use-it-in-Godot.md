@@ -46,4 +46,4 @@ Seed - Seed for the random number generation
 ${{\color{#ee5253}\textsf{  After\ adding\ or\ creating\ the\ model\ the\ tiles\ you\ have\ to\ reselect\ them\ in\ the\ tileset\ panel\ for\ time\ being.\ It\ will\ be\ patched\ in\ the\ future\ as\ futher\ investigation\ is\ needed.\ \}}}\$
 ![TileSet](https://github.com/Stasty-Godot-Projects/WFC-Layered-Model-Godot/assets/56360708/f4f00fb9-9fd8-460c-9118-fc3679ad5cb5)
 
-Resource and the JSON format can be checked in different section
+Resource and the JSON format can be checked in different section. For now the generation starts on the _Ready function called by engine and don't handle genration errors. Problem of the handling such errors is top priority for future release. 
